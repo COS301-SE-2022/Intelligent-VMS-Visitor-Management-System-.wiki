@@ -139,7 +139,7 @@
 <div align="center"> 
 <img width="800" alt="Screenshot 2022-10-23 at 17 19 45" src="https://user-images.githubusercontent.com/84472524/197401506-ab1a96b6-ac9c-46a0-a483-a722e9ad3ba0.png">
 </div>
-4. From here you can either de-authorize the account, see step 5 or delete the account, see step 6
-5. Click or slide the "Authorize" slider and then either confirm or decline the de-authorization
+4. From here you can either de-authorize the account, see step 5 or delete the account, see step 6<br/>  
+5. Click or slide the "Authorize" slider and then either confirm or decline the de-authorization<br/>  
 6. Click on the delete account button and then either confirm or decline the account deletion
 
