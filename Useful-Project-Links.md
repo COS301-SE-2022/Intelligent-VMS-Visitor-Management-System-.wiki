@@ -1,0 +1,14 @@
+## For those who want a visual
+<a href="#" target="blank">📽 Project Summary</a>
+
+<a href="https://drive.google.com/file/d/1yz_Nz23otto52HPwkg4rQuaamllkoZR4/view?usp=sharing" target="blank">🎢 Advert</a>
+
+<a href="https://github.com/COS301-SE-2022/Intelligent-VMS-Visitor-Management-System-/wiki/Deployment" target="blank">🚀 System Deployment</a>
+
+## For those who want to play around
+
+<a href="https://github.com/COS301-SE-2022/Intelligent-VMS-Visitor-Management-System-/wiki/Tutorial" target="blank">🦾 Tutorial</a>
+
+<a href="https://docs.google.com/document/d/1YLsJSseVc8EUI0MPoKMe_InlRHobMgEgD7avqhEulSM/edit?usp=sharing" target="blank">💡 Usage</a>
+
+<a href="https://docs.google.com/document/d/124ubxwnVHgESve9ysGf2L5XBBt-JyZ_6pMC4tz4P6rE/edit?usp=sharing">📲 Technical Installation Manual</a>
