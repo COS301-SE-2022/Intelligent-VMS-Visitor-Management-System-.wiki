@@ -1,1 +1,1 @@
-Welcome to the Intelligent-VMS-Visitor-Management-System- wiki!
+Welcome to the Intelligent-VMS-Visitor-Management-System wiki!
