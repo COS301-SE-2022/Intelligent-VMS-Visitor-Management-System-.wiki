@@ -1,5 +1,5 @@
 ## For those who want a visual
-<a href="#" target="blank">📽 Project Summary</a>
+<a href="https://docs.google.com/presentation/d/1lyTS3oDEhc7eu0Z0eoTeY4WyLZ3xq2K_/edit?usp=sharing&ouid=105848019530783300009&rtpof=true&sd=true" target="blank">📽 Project Summary</a>
 
 <a href="https://drive.google.com/file/d/1yz_Nz23otto52HPwkg4rQuaamllkoZR4/view?usp=sharing" target="blank">🎢 Advert</a>
 
