@@ -12,3 +12,7 @@
 <a href="https://github.com/COS301-SE-2022/Intelligent-VMS-Visitor-Management-System-/wiki/Usage" target="blank">💡 Usage</a>
 
 <a href="https://docs.google.com/document/d/124ubxwnVHgESve9ysGf2L5XBBt-JyZ_6pMC4tz4P6rE/edit?usp=sharing">📲 Technical Installation Manual</a>
+
+## Extra
+
+<a href="https://docs.google.com/document/d/1y0HffcN_IsIZRsBgDtSsn6qh53J1bAoKyN5Jm0LLbfU/edit?usp=sharing">🤖 Visitor And Parking Forecast Model</a>
