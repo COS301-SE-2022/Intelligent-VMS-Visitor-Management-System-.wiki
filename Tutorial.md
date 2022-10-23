@@ -84,12 +84,14 @@
 
 3. Upon successful recognition a modal will popup with the invite information.
 <div align="center">
-<img width="1353" alt="Screenshot 2022-10-23 at 13 42 38" src="https://user-images.githubusercontent.com/29174023/197390194-1430fcc8-ca67-4fd3-9173-b65708503bd0.png">
+<img width="800" alt="Screenshot 2022-10-23 at 13 42 38" src="https://user-images.githubusercontent.com/29174023/197390194-1430fcc8-ca67-4fd3-9173-b65708503bd0.png">
 </div>
 
 ### View Invite Information By Visitor Name
 1. Enter the visitor's name to find invites with that name.
-<img width="1290" alt="Screenshot 2022-10-23 at 13 45 57" src="https://user-images.githubusercontent.com/29174023/197390256-eb556d08-604f-45a0-a69f-5c983b169792.png">
+<div align="center">
+<img width="800" alt="Screenshot 2022-10-23 at 13 45 57" src="https://user-images.githubusercontent.com/29174023/197390256-eb556d08-604f-45a0-a69f-5c983b169792.png">
+</div>
 
 ### Perform bulk sign-in
 
