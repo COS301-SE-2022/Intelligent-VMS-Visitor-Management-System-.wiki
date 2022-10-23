@@ -9,6 +9,6 @@
 
 <a href="https://github.com/COS301-SE-2022/Intelligent-VMS-Visitor-Management-System-/wiki/Tutorial" target="blank">🦾 Tutorial</a>
 
-<a href="https://docs.google.com/document/d/1YLsJSseVc8EUI0MPoKMe_InlRHobMgEgD7avqhEulSM/edit?usp=sharing" target="blank">💡 Usage</a>
+<a href="https://github.com/COS301-SE-2022/Intelligent-VMS-Visitor-Management-System-/wiki/Usage" target="blank">💡 Usage</a>
 
 <a href="https://docs.google.com/document/d/124ubxwnVHgESve9ysGf2L5XBBt-JyZ_6pMC4tz4P6rE/edit?usp=sharing">📲 Technical Installation Manual</a>
