@@ -98,11 +98,48 @@
 ## Admin User
 
 ### Change System Restrictions
+1. Use the burger menu in the top right to navigate to "Admin Dashboard"
+2. Change any of the system restrictions
+
+<div align="center">
+<img width="1000" alt="Screenshot 2022-10-23 at 17 19 45" src="https://user-images.githubusercontent.com/84472524/197400325-a5d89ec1-2439-4800-b99a-431301cb4739.png">
+</div>
+3. Save or cancel the changes
 
 ### Generate an User Report
+1. On the Admin dashboard search for a user in the search bar, top right of the screen, you can use Petual as an example
+2. Select one of the user profiles that appears and it will open up the user analytics page
+3. Scroll to the bottom of this page and select the start/end month and click the "PDF Report" button
+<div align="center">
+<img width="800" alt="Screenshot 2022-10-23 at 17 19 45" src="https://user-images.githubusercontent.com/84472524/197400783-9a88ccfd-76b5-4b40-8378-34aca213de55.png">
+</div>
 
 ### Download Chart
+1. Click on the download button on the bottom left of any of the charts
+<div align="center">
+<img width="600" alt="Screenshot 2022-10-23 at 17 19 45" src="https://user-images.githubusercontent.com/84472524/197401177-5e5d6e9c-a3d2-4daf-988f-a5e332e3c989.png">
+</div>
+
 
 ### Authorise Receptionist Account
+1. Use the burger menu in the top right to navigate to "Manage Users"
+2. Scroll down to the receptionist section and click the authorize slider
+3. Either confirm or decline the authorization
+<div align="center">
+<img width="500" alt="Screenshot 2022-10-23 at 17 19 45" src="https://user-images.githubusercontent.com/84472524/197401085-5deb006b-f8c8-405a-b40d-d7749bb2a228.png">
+</div>
+
+
+
 
 ### De-authorise and delete User Account
+1. On the Admin dashboard search for a user in the search bar, top right of the screen, you can use Petual as an example
+2. Select one of the user profiles that appears and it will open up the user analytics page
+3. Scroll to the bottom of this page and you will see a Manage User Account section
+<div align="center"> 
+<img width="800" alt="Screenshot 2022-10-23 at 17 19 45" src="https://user-images.githubusercontent.com/84472524/197401506-ab1a96b6-ac9c-46a0-a483-a722e9ad3ba0.png">
+</div>
+4. From here you can either de-authorize the account, see step 5 or delete the account, see step 6
+5. Click or slide the "Authorize" slider and then either confirm or decline the de-authorization
+6. Click on the delete account button and then either confirm or decline the account deletion
+
