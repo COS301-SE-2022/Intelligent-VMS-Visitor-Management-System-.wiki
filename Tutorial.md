@@ -1,5 +1,3 @@
-# Tutorial
-
 ## Resident User
 
 ### Creating An Invite
