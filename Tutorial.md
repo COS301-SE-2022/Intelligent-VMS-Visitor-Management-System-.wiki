@@ -94,8 +94,30 @@
 </div>
 
 ### Perform bulk sign-in
+1. Keep track of visitors in an excel file in the following format
+<div align="center">
+<img width="800" alt="Screenshot 2022-10-23 at 19 02 31" src="https://user-images.githubusercontent.com/29174023/197405537-af4e9b90-d141-4827-a5f0-7c0663db04b6.png">
+</div>
+
+2. Convert file to csv file
+
+3. Upload to receptionist dashboard using bulk sign in button
+<div align="center">
+<img width="800" alt="Screenshot 2022-10-23 at 19 02 02" src="https://user-images.githubusercontent.com/29174023/197405560-2993c442-d4dc-4ac6-8ab4-a54c695679fd.png">
+</div>
 
 ### Authorise Resident User Account
+1. Navigate to the manage residents page.
+
+<div align="center">
+<img width="800" alt="Screenshot 2022-10-23 at 19 09 59" src="https://user-images.githubusercontent.com/29174023/197405687-afa0fcc2-48e9-4ffe-8593-662754555801.png">
+</div>
+
+2. Click on the authorise toggle and then click on the confirm button to activate the resident account.
+<div align="center">
+<img width="800" alt="Screenshot 2022-10-23 at 19 11 15" src="https://user-images.githubusercontent.com/29174023/197405743-9469a9e5-d33f-4310-8bd3-2ac7926431b3.png">
+</div>
+
 
 ## Admin User
 
