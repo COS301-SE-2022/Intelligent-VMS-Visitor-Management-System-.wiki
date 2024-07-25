@@ -19,7 +19,7 @@
 
 <div markdown="1">
     <h4>Stefan Van Schoor</h4>
-    <img align="left" height="150px" src="https://user-images.githubusercontent.com/29174023/167297006-70cd1ca1-612f-428d-8328-c7fbc14afb19.jpeg" />
+    <img align="left" height="150px" src="https://user-images.githubuserc328-c7fbc14afb19.jpeg" />
     <p>
         I am keenly interested in computer and network security and enjoy a wide variety of challenges. I have been programming for 6 years so I am quite         experienced in a wide variety of languages and disciplines. In my free time I enjoy PC gaming and watching tv series.
     </p>
